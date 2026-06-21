@@ -1,0 +1,14 @@
+# Sensitive config
+config.php
+
+# Uploaded files (keep folder structure)
+uploads/*
+!uploads/.htaccess
+
+# Misc
+imgtest.txt
+response.json
+models.txt
+*.log
+.DS_Store
+Thumbs.db
